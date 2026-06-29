@@ -1,0 +1,21 @@
+h3 {
+    color: blueviolet;
+    font-size: 70px;
+    background-color: bisque;
+    text-align: center;
+    text-transform: capitalize;
+}
+#abc {
+    color: blue;
+    font-size: 45px;
+    text-align: left;
+    background: transparent;
+}
+p {
+    color: cadetblue;
+    font-size: 50px;
+}
+.one {
+    color: brown;
+    background: #ddd;
+}
